@@ -1,0 +1,102 @@
+/* CSS Reset */
+* {
+
+    margin: 0;
+    padding: 0;
+}
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;  /* Define a fonte */
+    line-height: 1.6;  /* Define a altura da linha dos textos*/
+    color: #10001f;  /* Define a cor da fonte usando um hexadecimal*/
+    background-color: #f9f9f9;  /* Define a cor de fundo usando um hexadecimal*/
+}
+
+/* Header */
+header {
+
+    padding: 20px;  /* Define o espaçamento do header */
+    background: linear-gradient(135deg, #E56884, #7484ED);  /* Definindo a cor de fundo do header */
+    text-align: center;  /* Centralizando os textos do header */
+}
+
+header h1 {
+
+    font-size: 24px;  /* Define somente o texto do h1 com o tamanho de 20px */
+    margin-top: 10px;  /* Define somente a margem top com 20px */
+}
+
+header p {
+
+    font-size: 14px;  /* Define somente o texto do p com o tamanho de 14px */
+    margin-top: 5px;  /* Define somente a margem top com 20px */
+}
+
+header nav ul li {
+
+    display: inline;  /* Alinha os ítens de navegação */
+    margin-right: 20px;  /* Insere uma margem a direita nos ítens de navegação */
+    
+}
+
+header nav ul li a {
+
+    color: #fafafa;  /* Define a cor das âncoras (a) */
+    text-decoration: none;  /* Retira o sublinhado das âncoras (a)*/
+    font-weight: bold;  /* Acresenta um negrito nas palavras */
+}
+
+/* Seção */
+section {
+
+    padding: 20px;  /* Define o espaçamento dos elementos das seções com margem de 20px */
+    margin: 10px auto;  /* Define todas as margens com 10px */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);  /* Acrescenta um sombreamento */
+    border-radius: 10px;  /* Adiciona um raio para a borda */
+}
+
+section h2 {
+
+    text-align: center;  /* Centraliza o texto do h2 dentro da section */
+    margin-bottom: 15px;  /* Adiciona uma margem inferior */
+    font-size: 20px;  /* Atribui o tamanho de 20px ao h2 */
+}
+
+article {
+
+    margin-bottom: 15px;  /* Adiciona uma margem inferior */
+    padding: 10px;  /* Define o espaçamento dos elemento */
+    border: 1px solid #ddd;  /* Define uma borda */
+    border-radius: 10px;  /* Adiciona um raio para a borda */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);  /* Acrescenta um sombreamento */
+}
+
+article a {
+
+    text-decoration: none;  /* Retira o sublinhado das âncoras (a)*/
+    font-weight: bold;  /* Acresenta um negrito nas palavras */
+    color: #10001f;  /* Define a cor das âncoras (a) */
+}
+
+article a:hover {
+
+    color: #7484ED;  /* Muda a cor das âncoras quando passamos o ponteiro do mouse por cima */
+}
+
+/* Footer */
+footer {
+
+    color: #838285;
+    text-align: center;
+}
+
+footer a {
+
+    text-decoration: none;
+}
+
+footer a:hover {
+
+    text-decoration: underline;  /* Acrescenta o underline quando passamos o mouse */
+}
